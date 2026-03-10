@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Anirudh Rajgopal 👋
 
-<!--
-**anirudhr2005/anirudhr2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science (Data Science) Student at NMIMS University  
+📍 Mumbai, India  
 
-Here are some ideas to get you started:
+## 💻 Skills
+- Python
+- C++
+- JavaScript
+- SQL
+- React
+- Node.js
+- Git
+- Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- Real-Time Chat Application
+- Portfolio Website
+- Chess Game in C++
+
+## 🌐 Portfolio
+https://www.anirudh.world
+
+## 📫 Connect with me
+GitHub: https://github.com/anirudhr2005
